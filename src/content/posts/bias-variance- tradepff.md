@@ -2,8 +2,8 @@
 title: 关于偏差与方差的tradeoff
 published: 2026-11-17
 description: 关于偏差与方差的tradeoff
-tags: [ml]
-category: 
+tags: [cs229]
+category: ml
 draft: false
 ---
 
